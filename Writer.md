@@ -9,7 +9,7 @@ Writer оперирует  следующими сущностями:
 
 Для работы с этими сущностями необходимо реализовать класс DbImplModule или его наследника DbImplModuleWithPool
 
-abstract class DbImplModule<TCommand, TConnection, TReader> : ControlModule where TConnection : class
+    abstract class DbImplModule<TCommand, TConnection, TReader> : ControlModule where TConnection : class
     {
         public abstract RemoteResult ExecuteNonQuery(TCommand command);
 
