@@ -1,6 +1,6 @@
 Bricksdb - ....
 
-1. [[Архитектура|https://github.com/qoollo/bricksdb.wiki.git]]
+1. [[Архитектура| Architecture ]]
 
 2. Writer realization
 
