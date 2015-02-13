@@ -7,6 +7,7 @@ Writer оперирует  следующими сущностями:
 - команда к backend;
 - ридер из backend.
 
+
 Для работы с этими сущностями необходимо реализовать класс DbImplModule или его наследника DbImplModuleWithPool
 
     abstract class DbImplModule<TCommand, TConnection, TReader> 
