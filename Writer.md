@@ -8,7 +8,7 @@ Writer оперирует  следующими сущностями:
 - ридер из backend.
 
 
-Для работы с этими сущностями необходимо реализовать класс DbImplModule или его наследника DbImplModuleWithPool
+Для работы с этими сущностями необходимо реализовать класс [[DbImplModule| DbImplModule]]
 
     abstract class DbImplModule<TCommand, TConnection, TReader> 
         : ControlModule where TConnection : class
