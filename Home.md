@@ -2,7 +2,7 @@ Bricksdb - ....
 
 1. [[Архитектура| Architecture ]]
 
-2. [[Реализация Writer| Реализация Writer]]
+2. [[Writer| Логика Writer]]
 
 3. User realization
 
