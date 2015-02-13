@@ -7,15 +7,4 @@ Writer оперирует  следующими сущностями:
 - команда к backend;
 - ридер из backend.
 
-
 Для работы с этими сущностями необходимо реализовать класс [[DbImplModule| DbImplModule]]
-
-    abstract class DbImplModule<TCommand, TConnection, TReader> 
-        : ControlModule where TConnection : class
-    {
-        public abstract RemoteResult ExecuteNonQuery(TCommand command);
-
-        public abstract DbReader<TReader> CreateReader(TCommand command);
-
-        public abstract RentedElementMonitor<TConnection> RentConnectionInner();
-    } 
