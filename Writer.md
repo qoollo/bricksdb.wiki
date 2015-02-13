@@ -5,6 +5,6 @@
 Writer оперирует  следующими сущностями:
 - подключение к backend;
 - команда к backend;
-- ридер из backend.
+- [[DbImplModule| DbReader]] из backend. 
 
 Для работы с этими сущностями необходимо реализовать класс [[DbImplModule| DbImplModule]]
