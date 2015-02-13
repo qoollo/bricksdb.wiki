@@ -1,4 +1,4 @@
-Данный класс служит механизмом для общения с backend. Создаёт подключение к backend, выполняет запрос к нему и создаёт ридер 
+Данный класс служит механизмом для общения с backend. Создаёт подключение к backend, выполняет запрос к нему и создаёт ридер. Существует наследник, создающий пул подключений к backend - DbImplModuleWithPool
 
     abstract class DbImplModule<TCommand, TConnection, TReader> 
         : ControlModule where TConnection : class
