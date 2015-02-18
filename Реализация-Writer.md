@@ -7,6 +7,7 @@
 - команда к backend;
 - [[ридер| DbReader]] из backend. 
 Именно этот класс обеспечивает доступ к backend с помощью этих сущностей.
+
 2. Работа с метатаблицей.
 
 Необходимо реализовать интерфейс [[IMetaDataCommandCreator<TCommand, TReader>|IMetaDataCommandCreator]], в котором описаны все действия работы с метатаблицей.
