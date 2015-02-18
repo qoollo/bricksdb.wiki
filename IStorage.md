@@ -1,6 +1,11 @@
 IStorage - Api, который имеет каждая таблица в системе.
 
-public interface IStorage<TKey, TValue>
+- Create, Update, Delete, Read и их вариации обращаются к одноимённым метода класса [[IUserCommandCreator|IUserCommandCreator]]. 
+- CustomOperation - метод позволяющий выполнить специфичные действия с данным. 
+- SayIAmHere - подключение к Distributor
+- GetOperationState - получения состояния асинхронного запроса.
+
+    public interface IStorage<TKey, TValue>
     {
         RequestDescription Create(TKey key, TValue value);
         RequestDescription Update(TKey key, TValue value);
