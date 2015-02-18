@@ -4,7 +4,7 @@ Bricksdb - ....
 
 2. [[Writer| Логика Writer]]
 
-3. User realization
+3. [[Distributor| Логика Distributor]]
 
 4. Add server
 
