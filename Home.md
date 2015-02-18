@@ -1,6 +1,6 @@
 Bricksdb - ....
 
-1. [[Архитектура| Architecture ]]
+1. [[Компоненты системы| Components ]]
 
 2. [[Writer| Логика Writer]]
 
