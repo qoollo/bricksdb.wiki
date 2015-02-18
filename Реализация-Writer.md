@@ -15,4 +15,4 @@
 3. Работа с пользовательской таблицей
 
     Интерфейс [[IUserCommandCreator|IUserCommandCreator]] описывает работу с пользовательской таблицей для определённого вида backend.
-4. [[IDataProvider|IDataProvider]] - описание данного в для Writer
+4. [[IDataProvider|IDataProvider]] - описание данного для каждой из таблиц
